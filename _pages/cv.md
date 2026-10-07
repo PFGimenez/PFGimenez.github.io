@@ -74,6 +74,7 @@ I was a member of the working group that lead to the ANSSI publication [Building
 
 ### PhD defense jury member
 
+- Bilel Saghrouchni (2027, INSA Lyon)
 - Léa Kenmogne (2026, Inria Grenoble)
 - Gabin Noblet (2026, LAAS-CNRS)
 - Hamdi Friji (2024, Télécom SudParis)
@@ -100,7 +101,7 @@ I am also a member of the Technical Committee of the PTCC.
 - ISSRE 2020
 
 #### Artificial intelligence conferences
-- ARTMAN 2023, 2024, 2025
+- ARTMAN 2023, 2024, 2025, 2026
 - ECAI 2023
 - AAAI 2021, 2022
 - IJCAI 2020

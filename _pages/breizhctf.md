@@ -7,6 +7,10 @@ title: "BreizhCTF Challenges"
 
 The [BreizhCTF](https://www.breizhctf.com/) is the largest in-person CTF competition in France, with about 600 participants distributed in 120 teams. Since 2024, the PIRAT team creates realistic challenges to this CTF, with an emphasis on multiple-steps attacks, recent vulnerabilities, and elaborate scenarios.
 
+# 2027 -- ???
+
+We are still creating this one :)
+
 # 2026 -- SKY_FALL[M]
 
 ![](https://pfgimenez.fr/images/skyfallm_logo.png)
@@ -17,7 +21,7 @@ The [BreizhCTF](https://www.breizhctf.com/) is the largest in-person CTF competi
 In this scenario, the player takes on the role of a secret agent (from an unnamed fictional agency). A malicious LLM has taken control of a satellite and is threatening to crash it into Earth. The objective is to infiltrate a company so that the participant can connect to the satellite. At the end of the challenge, participants will come to a (real) Minitel connected to an LLM. Players will have to convince the LLM to reveal a secret to them in order to win the challenge.
 
 Links:
-- [Challenge repository](https://gitlab.inria.fr/pirat-public/sky_fallm)
+- [Challenge repository with write-up](https://gitlab.inria.fr/pirat-public/sky_fallm)
 
 ![](https://pfgimenez.fr/images/bctf26.jpg)
 
