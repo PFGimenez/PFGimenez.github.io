@@ -84,6 +84,10 @@ I was a member of the working group that lead to the ANSSI publication [Building
 
 ### PC member, expert assessments and reviewer
 
+### Steering committee
+
+I am a member of the steering committee of the [RESSI](https://ressi.fr) national conference.
+
 ### Expert assessments
 
 I occasionally serve as an expert for ANR (Agence Nationale de la Recherche), ANRT (Association Nationale de la Recherche et de la Technologie) and PTCC (Programme de Transfert au Campus Cyber).
@@ -91,7 +95,7 @@ I occasionally serve as an expert for ANR (Agence Nationale de la Recherche), AN
 I am also a member of the Technical Committee of the PTCC.
 
 #### Security conferences
-- THCon 2022, 2023, 2024, 2025, 2026
+- THCon 2022, 2023, 2024, 2025, 2026, 2027
 - ERTS 2024, 2026
 - ESORICS 2025, 2026
 - RESSI 2025
