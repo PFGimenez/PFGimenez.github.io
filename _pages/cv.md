@@ -11,6 +11,7 @@ redirect_from:
 
 ## Recent positions
 
+- I obtained my HDR ("Habilitation à Diriger des Recherches") in November 2026
 - Since 2024: Research scientist in cybersecurity and artificial intelligence
     - Inria (Rennes, France)
     - Intrusion detection and security data generation
@@ -39,12 +40,14 @@ I was the Inria’s PI (principal investigator) of the [SecGen](https://files.in
 ### Doctoral advisor
 
 I am currently co-supervising 4 PhD students:
-- Grégor Quetel on intrusion detection system by semantics inference based on instrumented parsers (with Laurent Pautet, Thomas Robert and Eric Alata)
-- Fanny Dijoud on intrusion detection system from both applications logs and network traffic packets (with Michel Hurfin, Frédéric Majorczyk and Barbara Pilastre)
-- Solène Delourme on automatic detection and response in SOC with generative AI (with Jean-François Lalande, Tony Quertier and Colin Leverger)
+- Atieh Atieh on the applications of graph foundation models in cybersecurity (with Michel Hurfin, Barbara Pilastre and Corentin Larroche)
 - Antoine Cellier on synthetic network and system data generation (with Gilles Guette and Frédéric Majorczyk)
+- Solène Delourme on automatic detection and response in SOC with generative AI (with Jean-François Lalande, Tony Quertier and Colin Leverger)
+- Rayen Doudech on spam analysis (with Valérie Viet Triem Tong and Romain Deveaud)
 
 Alumni PhD:
+- Fanny Dijoud on intrusion detection system from both applications logs and network traffic packets (with Michel Hurfin, Frédéric Majorczyk and Barbara Pilastre), defended in 2026
+- Grégor Quetel on intrusion detection system by semantics inference based on instrumented parsers (with Laurent Pautet, Thomas Robert and Eric Alata), defended in 2026
 - Vincent Raulin on dynamic malware analysis (with Valérie Viet Triem Tong and Yufei Han), defended in 2025
 - Maxime Lanvin on unsupervised intrusion detection in networks (with Ludovic Mé, Grégory Blanc, Yufei Han and Frédéric Majorczyk), defended in 2024
 - Adrien Schoen on network packets generation for IDS evaluation (with Ludovic Mé, Éric Totel, Yufei Han and Frédéric Majorczyk), defended in 2024
