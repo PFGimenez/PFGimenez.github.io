@@ -11,7 +11,7 @@ redirect_from:
 
 ## Recent positions
 
-- I obtained my HDR ("Habilitation à Diriger des Recherches") in November 2026
+- I obtained my HDR ("[Habilitation à Diriger des Recherches](https://en.wikipedia.org/wiki/Habilitation_to_Supervise_Research)") in November 2026
 - Since 2024: Research scientist in cybersecurity and artificial intelligence
     - Inria (Rennes, France)
     - Intrusion detection and security data generation
@@ -42,7 +42,7 @@ I was the Inria’s PI (principal investigator) of the [SecGen](https://files.in
 I am currently co-supervising 4 PhD students:
 - Atieh Atieh on the applications of graph foundation models in cybersecurity (with Michel Hurfin, Barbara Pilastre and Corentin Larroche)
 - Antoine Cellier on synthetic network and system data generation (with Gilles Guette and Frédéric Majorczyk)
-- Solène Delourme on automatic detection and response in SOC with generative AI (with Jean-François Lalande, Tony Quertier and Colin Leverger)
+- Solène Delourme on automatic detection and response in SOC with generative AI (with Jean-François Lalande and Tony Quertier)
 - Rayen Doudech on spam analysis (with Valérie Viet Triem Tong and Romain Deveaud)
 
 Alumni PhD:
